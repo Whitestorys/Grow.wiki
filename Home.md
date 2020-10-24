@@ -1,1 +1,1 @@
-http://mirrors.melbourne.co.uk/ubuntu-releases/20.10/ubuntu-20.10-desktop-amd64.iso
+https://github.com/Whitestorys/Actions-OpenWrt/suites/1391672143/artifacts/23026201
