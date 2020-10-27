@@ -1,1 +1,1 @@
-http://mirrors.melbourne.co.uk/ubuntu-releases/20.10/ubuntu-20.10-live-server-amd64.iso
+https://github.com/Aibx/OpenWRT-R619AC/releases/download/2020.10.27-1219/openwrt-ipq40xx-generic-p2w_r619ac-128m-squashfs-nand-sysupgrade.bin
