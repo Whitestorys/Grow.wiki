@@ -1,1 +1,1 @@
-https://github.com/Aibx/OpenWRT-R619AC/releases/download/2020.10.27-1219/openwrt-ipq40xx-generic-p2w_r619ac-128m-squashfs-nand-sysupgrade.bin
+https://pan.dii.ink/Od/pan/%E8%A7%86%E9%A2%91/WORLD%20ORDER%20-MISSING%20BEAUTY-.mp4
